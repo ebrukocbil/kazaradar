@@ -1,0 +1,260 @@
+rel_path,class_name,prob,pred
+Accident/real_videos__zCJ_1fc2nwk_00_f43.jpg,Kaza Var,0.13084545731544495,0
+Accident/real_videos__zCJ_1fc2nwk_00_f56.jpg,Kaza Var,0.16008344292640686,0
+data/train/Accident/test26_14.jpg,Kaza Var,0.22215694189071655,0
+data/train/Accident/test26_17.jpg,Kaza Var,0.2660326361656189,0
+data/val/Accident/test26_12.jpg,Kaza Var,0.2687947750091553,0
+data/train/Accident/test26_24.jpg,Kaza Var,0.2688313126564026,0
+data/test/Accident/test26_23.jpg,Kaza Var,0.28431352972984314,0
+data/train/Accident/test26_25.jpg,Kaza Var,0.28486397862434387,0
+data/val/Accident/test26_15.jpg,Kaza Var,0.2876097559928894,0
+data/train/Accident/test26_13.jpg,Kaza Var,0.2911038398742676,0
+data/train/Accident/test26_31.jpg,Kaza Var,0.3076990842819214,0
+Accident/real_videos__YiQToVQInNw_00_f97.jpg,Kaza Var,0.31390881538391113,0
+data/train/Accident/test26_20.jpg,Kaza Var,0.3140909671783447,0
+data/val/Accident/test26_26.jpg,Kaza Var,0.31997203826904297,0
+data/train/Accident/test26_29.jpg,Kaza Var,0.32167482376098633,0
+Accident/real_videos__dmwcqNAuZcM_1_00_f331.jpg,Kaza Var,0.32391613721847534,0
+data/test/Accident/test26_30.jpg,Kaza Var,0.3251952826976776,0
+data/train/Accident/test26_28.jpg,Kaza Var,0.33532166481018066,0
+data/train/Accident/test26_16.jpg,Kaza Var,0.3411799967288971,0
+data/val/Accident/test26_22.jpg,Kaza Var,0.3475491404533386,0
+data/train/Accident/test26_18.jpg,Kaza Var,0.34823867678642273,0
+Accident/real_videos__9nmufil1vvo_00_f193.jpg,Kaza Var,0.34959664940834045,0
+Accident/real_videos__SUjTl7OifoA_00_f71.jpg,Kaza Var,0.3522082567214966,0
+data/train/Accident/test26_19.jpg,Kaza Var,0.35295364260673523,0
+Accident/real_videos__K4we-6FhePo_00_f65.jpg,Kaza Var,0.35905638337135315,0
+data/train/Accident/test26_21.jpg,Kaza Var,0.36166033148765564,0
+Accident/real_videos__HsI9suJ4Mkw_00_f251.jpg,Kaza Var,0.36461126804351807,0
+Accident/real_videos__russia11_00_f246.jpg,Kaza Var,0.3914378583431244,0
+Accident/real_videos__LDFzVFnuKIg_00_f74.jpg,Kaza Var,0.39294731616973877,0
+Accident/real_videos__9nmufil1vvo_00_f163.jpg,Kaza Var,0.39410600066185,0
+Accident/real_videos__pB-O0UY9gM8_00_f60.jpg,Kaza Var,0.39602839946746826,0
+Accident/real_videos__LDFzVFnuKIg_00_f59.jpg,Kaza Var,0.3994216024875641,0
+Accident/real_videos__K4we-6FhePo_00_f80.jpg,Kaza Var,0.40587154030799866,0
+data/train/Accident/test26_27.jpg,Kaza Var,0.4065796732902527,0
+Accident/real_videos__Ns30XeulhHo_04_f48.jpg,Kaza Var,0.4167217016220093,0
+Accident/real_videos__IbJBE53NXZc_00_f106.jpg,Kaza Var,0.4183047413825989,0
+Accident/real_videos__w_4-UPeU_zc_00_f119.jpg,Kaza Var,0.42098256945610046,0
+Accident/real_videos__CRFFj83OIDU_00_f97.jpg,Kaza Var,0.4272765517234802,0
+Accident/real_videos__CRFFj83OIDU_00_f115.jpg,Kaza Var,0.42864206433296204,0
+Accident/real_videos__IbJBE53NXZc_00_f120.jpg,Kaza Var,0.43023598194122314,0
+Accident/real_videos__WyJmpozauFo_00_f75.jpg,Kaza Var,0.43155261874198914,0
+Accident/real_videos__w_4-UPeU_zc_00_f133.jpg,Kaza Var,0.4435461461544037,0
+Accident/real_videos__fhZ9Mb-Ps3M_00_f259.jpg,Kaza Var,0.4443335235118866,0
+Accident/real_videos__0Kh7K1ftejg_00_f31.jpg,Kaza Var,0.44465506076812744,0
+Accident/real_videos__KWBc4BKAUso_00_f96.jpg,Kaza Var,0.4480353593826294,0
+Accident/real_videos__JZcTEwl1Od4_00_f246.jpg,Kaza Var,0.4543403089046478,0
+Accident/real_videos__PYeSHbpGyn4_00_f170.jpg,Kaza Var,0.4545716345310211,0
+Accident/real_videos__jhkWGmAajmE_00_f95.jpg,Kaza Var,0.45605844259262085,0
+Accident/real_videos__vR3sZ1IxPAo_00_f307.jpg,Kaza Var,0.45667776465415955,0
+Accident/real_videos___hJdTE1wHoI_00_f197.jpg,Kaza Var,0.4579014182090759,0
+Accident/real_videos__jfGiD4S9OiA_00_f31.jpg,Kaza Var,0.4579087793827057,0
+Accident/real_videos__gmz3d4kegRk_00_f128.jpg,Kaza Var,0.4586225152015686,0
+Accident/real_videos__CfyyqTRMA6A_00_f48.jpg,Kaza Var,0.46034425497055054,0
+Accident/real_videos__SUjTl7OifoA_00_f86.jpg,Kaza Var,0.4606309235095978,0
+Accident/real_videos__gmz3d4kegRk_00_f113.jpg,Kaza Var,0.4606746435165405,0
+Accident/real_videos__0Kh7K1ftejg_00_f16.jpg,Kaza Var,0.46089479327201843,0
+Accident/real_videos__HsI9suJ4Mkw_00_f231.jpg,Kaza Var,0.46579980850219727,0
+Accident/real_videos__yA0g2eWjmNs_00_f94.jpg,Kaza Var,0.4665495753288269,0
+Accident/real_videos__bI_W3ZOeuUM_00_f144.jpg,Kaza Var,0.46961498260498047,0
+Accident/real_videos__udxjyNtNiV4_00_f99.jpg,Kaza Var,0.47051146626472473,0
+Accident/real_videos__jNzHFeCP2DU_00_f123.jpg,Kaza Var,0.47108080983161926,0
+Accident/real_videos__7KAkcOyPqkw_00_f89.jpg,Kaza Var,0.47115957736968994,0
+Accident/real_videos__yA0g2eWjmNs_00_f79.jpg,Kaza Var,0.4760381281375885,0
+Accident/real_videos__fhZ9Mb-Ps3M_00_f289.jpg,Kaza Var,0.4791262745857239,0
+Accident/real_videos__7_GBBO6jreo_00_f162.jpg,Kaza Var,0.4791615605354309,0
+Accident/real_videos__eqwBLPxQ0z0_00_f86.jpg,Kaza Var,0.48051562905311584,0
+Accident/real_videos__jrbryXS0w74_00_f126.jpg,Kaza Var,0.4828270971775055,0
+Accident/real_videos__CfyyqTRMA6A_00_f40.jpg,Kaza Var,0.48859646916389465,0
+Accident/real_videos__eqwBLPxQ0z0_00_f101.jpg,Kaza Var,0.4919346868991852,0
+Accident/real_videos__Chf8yRqccCM_00_f70.jpg,Kaza Var,0.49464911222457886,0
+Accident/real_videos__7_GBBO6jreo_00_f137.jpg,Kaza Var,0.4956335723400116,0
+Accident/real_videos__BVXW2dz2OYA_00_f49.jpg,Kaza Var,0.4965827167034149,0
+Accident/real_videos__W1hVOBEgpJA_00_f107.jpg,Kaza Var,0.4967392683029175,0
+Accident/real_videos__nHKTuIJZA1U_00_f71.jpg,Kaza Var,0.49751806259155273,0
+Accident/real_videos__7KAkcOyPqkw_00_f104.jpg,Kaza Var,0.49777814745903015,0
+Accident/real_videos__WyJmpozauFo_00_f60.jpg,Kaza Var,0.5035020112991333,0
+Accident/real_videos__LrMyR9M_g3I_00_f64.jpg,Kaza Var,0.5040590167045593,0
+Accident/real_videos__bZp0v_Xt8EU_00_f68.jpg,Kaza Var,0.5055618286132812,0
+Accident/real_videos___9tp71S2Gwg_00_f90.jpg,Kaza Var,0.5057539343833923,0
+Accident/real_videos__4C5ZiBP7R04_00_f139.jpg,Kaza Var,0.5061588287353516,0
+Accident/real_videos__h9vCRW9MVKI_00_f130.jpg,Kaza Var,0.5069407224655151,0
+Accident/real_videos__jhkWGmAajmE_00_f110.jpg,Kaza Var,0.508514940738678,0
+Accident/real_videos__qigDKE0vaXw_00_f88.jpg,Kaza Var,0.5088028311729431,0
+Accident/real_videos__a5_Q39h5LM4_00_f71.jpg,Kaza Var,0.5094072818756104,0
+Accident/real_videos__jfGiD4S9OiA_00_f41.jpg,Kaza Var,0.5138602256774902,0
+Accident/real_videos__x7yDzEf3TxM_00_f79.jpg,Kaza Var,0.5144804120063782,0
+Accident/real_videos__vR3sZ1IxPAo_00_f277.jpg,Kaza Var,0.5151339173316956,0
+Accident/real_videos__GDadq8Vznvc_00_f108.jpg,Kaza Var,0.5156131982803345,0
+Accident/real_videos__PYeSHbpGyn4_00_f185.jpg,Kaza Var,0.5164435505867004,0
+Accident/real_videos__GDadq8Vznvc_00_f123.jpg,Kaza Var,0.5171217322349548,0
+Accident/real_videos__OjjbNRuOJhc_01_f117.jpg,Kaza Var,0.5197018384933472,0
+Accident/real_videos__W1hVOBEgpJA_00_f122.jpg,Kaza Var,0.5207059383392334,0
+Accident/real_videos___9tp71S2Gwg_00_f105.jpg,Kaza Var,0.5209058523178101,0
+Accident/real_videos__R8HeYWy2-HI_00_f60.jpg,Kaza Var,0.521276593208313,0
+Accident/real_videos__KWBc4BKAUso_00_f106.jpg,Kaza Var,0.52159583568573,0
+Accident/real_videos__5K9ZZNwt9Fw_00_f69.jpg,Kaza Var,0.5218580365180969,0
+Accident/real_videos__jrbryXS0w74_00_f98.jpg,Kaza Var,0.5222698450088501,0
+Accident/real_videos__6CW7HogT0ZA_00_f128.jpg,Kaza Var,0.5233919620513916,0
+Accident/real_videos__ig4k6LEEMy0_00_f84.jpg,Kaza Var,0.5242034196853638,0
+Accident/real_videos__3yNBYymxHys_00_f219.jpg,Kaza Var,0.5248814821243286,0
+Accident/real_videos__Ns30XeulhHo_04_f60.jpg,Kaza Var,0.525516152381897,0
+Accident/real_videos__NDkAFTqHLzo_00_f87.jpg,Kaza Var,0.5267887711524963,0
+Accident/real_videos___hJdTE1wHoI_00_f182.jpg,Kaza Var,0.5269873142242432,0
+Accident/real_videos__JeUAtNDJk9A_00_f45.jpg,Kaza Var,0.5272771120071411,0
+Accident/real_videos__4C5ZiBP7R04_00_f154.jpg,Kaza Var,0.528836727142334,0
+Accident/real_videos__LrMyR9M_g3I_00_f79.jpg,Kaza Var,0.5292513966560364,0
+Accident/real_videos__a5_Q39h5LM4_00_f83.jpg,Kaza Var,0.5295522809028625,0
+Accident/real_videos__bI_W3ZOeuUM_00_f129.jpg,Kaza Var,0.5300731658935547,0
+Accident/real_videos__E65lhgBF1rM_00_f78.jpg,Kaza Var,0.5305034518241882,0
+Accident/real_videos__iXbPXFRanm4_00_f79.jpg,Kaza Var,0.5315033197402954,0
+Accident/real_videos__udxjyNtNiV4_00_f129.jpg,Kaza Var,0.5330519676208496,0
+Accident/real_videos__qigDKE0vaXw_00_f73.jpg,Kaza Var,0.5371226072311401,0
+Accident/real_videos__BVXW2dz2OYA_00_f39.jpg,Kaza Var,0.5384039282798767,0
+Accident/real_videos__nHKTuIJZA1U_00_f56.jpg,Kaza Var,0.5385127067565918,0
+Accident/real_videos__x7yDzEf3TxM_00_f94.jpg,Kaza Var,0.540361225605011,0
+Accident/real_videos__neosg71VJkY_00_f70.jpg,Kaza Var,0.5423863530158997,0
+Accident/real_videos__R9u_i3M7YYA_00_f103.jpg,Kaza Var,0.5425294637680054,0
+Accident/real_videos__jTOB7nAs2HE_00_f199.jpg,Kaza Var,0.5472499132156372,0
+Accident/real_videos__6CW7HogT0ZA_00_f98.jpg,Kaza Var,0.5502004027366638,0
+Accident/real_videos__ov4h43VcSuQ_00_f85.jpg,Kaza Var,0.5525029897689819,0
+Accident/real_videos__4XYVvTuLGCg_00_f66.jpg,Kaza Var,0.5534573793411255,0
+Accident/real_videos__R8HeYWy2-HI_00_f52.jpg,Kaza Var,0.5553010702133179,0
+Accident/real_videos__bZp0v_Xt8EU_00_f83.jpg,Kaza Var,0.557016134262085,0
+Accident/real_videos__cdKTiLurgOI_00_f315.jpg,Kaza Var,0.5577693581581116,0
+Accident/real_videos__4XYVvTuLGCg_00_f81.jpg,Kaza Var,0.5590860247612,0
+Accident/real_videos__zKzNUiaoHZI_00_f106.jpg,Kaza Var,0.5632343292236328,0
+data/train/Accident/test1_16.jpg,Kaza Var,0.5644770860671997,0
+Accident/real_videos__XSgpMS9s9B8_00_f47.jpg,Kaza Var,0.5671202540397644,0
+data/train/Accident/test13_21.jpg,Kaza Var,0.5690091252326965,0
+Accident/real_videos__h9vCRW9MVKI_00_f115.jpg,Kaza Var,0.5702491402626038,0
+Accident/real_videos__xJTY4uupVuI_00_f82.jpg,Kaza Var,0.5728634595870972,0
+Accident/real_videos__gbM45Kpz814_00_f81.jpg,Kaza Var,0.5770115852355957,0
+Accident/real_videos__YiQToVQInNw_00_f73.jpg,Kaza Var,0.5809997320175171,0
+Accident/real_videos__xJTY4uupVuI_00_f67.jpg,Kaza Var,0.5810288190841675,0
+Accident/real_videos__g59nWt3t9ZM_00_f21.jpg,Kaza Var,0.5813881754875183,0
+Accident/real_videos__lM1uI0uKh-U_00_f107.jpg,Kaza Var,0.5819896459579468,0
+Accident/real_videos__WTz4apKhaQY_00_f20.jpg,Kaza Var,0.5838778614997864,0
+Accident/real_videos__rRqKYOsYITQ_00_f131.jpg,Kaza Var,0.5847781300544739,0
+Accident/real_videos__IjYlfr_dwaE_00_f153.jpg,Kaza Var,0.5864337086677551,0
+Accident/real_videos__OjjbNRuOJhc_00_f94.jpg,Kaza Var,0.5888758897781372,0
+Accident/real_videos__gwHMR2FEVKA_00_f218.jpg,Kaza Var,0.5893685221672058,0
+Accident/real_videos__zKzNUiaoHZI_00_f121.jpg,Kaza Var,0.5903260111808777,0
+Accident/real_videos__OPrn1pj3g5M_00_f323.jpg,Kaza Var,0.5942379236221313,0
+Accident/real_videos__1fpsdsKWH_M_00_f149.jpg,Kaza Var,0.5943949818611145,0
+Accident/real_videos__WTz4apKhaQY_00_f16.jpg,Kaza Var,0.5949842929840088,0
+Accident/real_videos__zefBTt5RXko_00_f109.jpg,Kaza Var,0.5956480503082275,0
+Accident/real_videos__vbIXlHZnRo4_00_f68.jpg,Kaza Var,0.5966847538948059,0
+Accident/real_videos__lM1uI0uKh-U_00_f92.jpg,Kaza Var,0.5967704057693481,0
+Accident/real_videos__91DHD6SEyVU_00_f30.jpg,Kaza Var,0.5977119207382202,0
+Accident/real_videos__jTOB7nAs2HE_00_f184.jpg,Kaza Var,0.5983787178993225,0
+Accident/real_videos__vbIXlHZnRo4_00_f76.jpg,Kaza Var,0.5987874269485474,0
+Accident/real_videos__XSgpMS9s9B8_00_f62.jpg,Kaza Var,0.5996930599212646,0
+Accident/real_videos__1DTzvlqxm5c_00_f44.jpg,Kaza Var,0.5997516512870789,0
+Accident/real_videos__6eUG-Pp36_s_00_f377.jpg,Kaza Var,0.6004050970077515,0
+Accident/real_videos__rRqKYOsYITQ_00_f116.jpg,Kaza Var,0.6069903373718262,0
+Accident/real_videos__gwHMR2FEVKA_00_f188.jpg,Kaza Var,0.6086439490318298,0
+Accident/real_videos__ZQOzzKybkTA_00_f336.jpg,Kaza Var,0.610754668712616,0
+Accident/real_videos__NDkAFTqHLzo_00_f72.jpg,Kaza Var,0.6108776926994324,0
+Accident/real_videos__ZQOzzKybkTA_00_f366.jpg,Kaza Var,0.61244797706604,0
+Accident/real_videos__KxlGte5pVZs_00_f109.jpg,Kaza Var,0.612716555595398,0
+Accident/real_videos__CLxtkUlDwYs_00_f169.jpg,Kaza Var,0.614627480506897,0
+Accident/real_videos__3yNBYymxHys_00_f249.jpg,Kaza Var,0.6165382266044617,0
+Accident/real_videos__5K9ZZNwt9Fw_00_f61.jpg,Kaza Var,0.6166074872016907,0
+Accident/real_videos__F810q1TVR94_00_f139.jpg,Kaza Var,0.6198426485061646,0
+Accident/real_videos__mOwuW8t6-GQ_5_00_f93.jpg,Kaza Var,0.6199378371238708,0
+Non Accident/real_videos__yfkkIC-AN68_00_f31.jpg,Kaza Yok,0.6218968033790588,1
+Non Accident/real_videos__rRqKYOsYITQ_00_f20.jpg,Kaza Yok,0.6232667565345764,1
+Non Accident/real_videos__dVgyJhT1tiQ_00_f25.jpg,Kaza Yok,0.6262376308441162,1
+Non Accident/real_videos__fhZ9Mb-Ps3M_00_f66.jpg,Kaza Yok,0.6265080571174622,1
+Non Accident/real_videos__xJTY4uupVuI_00_f16.jpg,Kaza Yok,0.6276146769523621,1
+Non Accident/real_videos__jTOB7nAs2HE_00_f133.jpg,Kaza Yok,0.629947304725647,1
+Non Accident/real_videos__x7yDzEf3TxM_00_f28.jpg,Kaza Yok,0.6316201090812683,1
+Non Accident/real_videos__Tbl7dpfeXl8_00_f176.jpg,Kaza Yok,0.6341513991355896,1
+Non Accident/real_videos__4C5ZiBP7R04_00_f43.jpg,Kaza Yok,0.6344593167304993,1
+data/train/Non Accident/test9_3.jpg,Kaza Yok,0.63667893409729,1
+data/test/Non Accident/test8_3.jpg,Kaza Yok,0.63667893409729,1
+Non Accident/real_videos__lM1uI0uKh-U_00_f41.jpg,Kaza Yok,0.6423330903053284,1
+Non Accident/real_videos__russia11_00_f102.jpg,Kaza Yok,0.643753707408905,1
+Non Accident/real_videos__Tbl7dpfeXl8_00_f214.jpg,Kaza Yok,0.644940972328186,1
+Non Accident/real_videos__Yllfxm5QxVE_00_f4.jpg,Kaza Yok,0.6464551091194153,1
+Non Accident/real_videos__F810q1TVR94_00_f87.jpg,Kaza Yok,0.6469166278839111,1
+Non Accident/real_videos__Ga8NZJ64V80_00_f10.jpg,Kaza Yok,0.6518036723136902,1
+Non Accident/real_videos__nlRWwNiCtsE_00_f12.jpg,Kaza Yok,0.6569643020629883,1
+Non Accident/real_videos__CLxtkUlDwYs_00_f103.jpg,Kaza Yok,0.6578983664512634,1
+Non Accident/real_videos__Jr-RXkEv6Ds_00_f16.jpg,Kaza Yok,0.6585766077041626,1
+Non Accident/real_videos__fhZ9Mb-Ps3M_00_f156.jpg,Kaza Yok,0.661837100982666,1
+Non Accident/real_videos__eQ1QDZ811c0_00_f4.jpg,Kaza Yok,0.662246823310852,1
+Non Accident/real_videos__dmwcqNAuZcM_1_00_f242.jpg,Kaza Yok,0.663628876209259,1
+Non Accident/real_videos__eQ8yX8V88l8_00_f24.jpg,Kaza Yok,0.6645703911781311,1
+Non Accident/real_videos__6nlROBgKAnA_00_f71.jpg,Kaza Yok,0.6662827730178833,1
+Non Accident/real_videos__l_2BO67srNo_00_f23.jpg,Kaza Yok,0.6663751006126404,1
+Non Accident/real_videos__NJvjYUBWAc0_00_f46.jpg,Kaza Yok,0.6668588519096375,1
+Non Accident/real_videos__kABWTDKgc9U_00_f108.jpg,Kaza Yok,0.6693103313446045,1
+Non Accident/real_videos__KxlGte5pVZs_00_f49.jpg,Kaza Yok,0.6694294214248657,1
+data/train/Non Accident/test1_15.jpg,Kaza Yok,0.6699556708335876,1
+data/train/Non Accident/test_24.jpg,Kaza Yok,0.6704418063163757,1
+Non Accident/real_videos__cPyZuPSQrkI_00_f82.jpg,Kaza Yok,0.6722588539123535,1
+Non Accident/real_videos__3yNBYymxHys_00_f116.jpg,Kaza Yok,0.6759136915206909,1
+Non Accident/real_videos__y1FUdBq8QII_00_f15.jpg,Kaza Yok,0.6759927868843079,1
+Non Accident/real_videos__ig4k6LEEMy0_00_f26.jpg,Kaza Yok,0.6808959245681763,1
+Non Accident/real_videos__NJvjYUBWAc0_00_f2.jpg,Kaza Yok,0.683235228061676,1
+Non Accident/real_videos__zefBTt5RXko_00_f43.jpg,Kaza Yok,0.6847983598709106,1
+Non Accident/real_videos__sckLwIfeCT4_00_f19.jpg,Kaza Yok,0.6897076368331909,1
+Non Accident/real_videos__LklNl33KztU_00_f10.jpg,Kaza Yok,0.6920549273490906,1
+Non Accident/real_videos__E65lhgBF1rM_00_f11.jpg,Kaza Yok,0.6934763789176941,1
+Non Accident/real_videos__vR3sZ1IxPAo_00_f84.jpg,Kaza Yok,0.7014955878257751,1
+Non Accident/real_videos__-RrDtLjWsT4_00_f2.jpg,Kaza Yok,0.7034480571746826,1
+Non Accident/real_videos__cdKTiLurgOI_00_f264.jpg,Kaza Yok,0.704663872718811,1
+Non Accident/real_videos__Uc85umAPCc0_00_f13.jpg,Kaza Yok,0.7051271200180054,1
+Non Accident/real_videos__mTYWjKznhOY_00_f24.jpg,Kaza Yok,0.7087785601615906,1
+Non Accident/real_videos__-RrDtLjWsT4_00_f91.jpg,Kaza Yok,0.7156769633293152,1
+Non Accident/real_videos__F810q1TVR94_00_f111.jpg,Kaza Yok,0.7161597013473511,1
+Non Accident/real_videos__russia11_00_f6.jpg,Kaza Yok,0.7199551463127136,1
+Non Accident/real_videos__1fpsdsKWH_M_00_f47.jpg,Kaza Yok,0.7239089012145996,1
+Non Accident/real_videos__91DHD6SEyVU_00_f4.jpg,Kaza Yok,0.7316218018531799,1
+Non Accident/real_videos__9xwZ_urlz-k_00_f12.jpg,Kaza Yok,0.7358086109161377,1
+Non Accident/real_videos__rQy2l6gxB8c_3_00_f90.jpg,Kaza Yok,0.736206591129303,1
+Non Accident/real_videos__KxlGte5pVZs_00_f73.jpg,Kaza Yok,0.7362093329429626,1
+Non Accident/real_videos___hJdTE1wHoI_00_f131.jpg,Kaza Yok,0.7365767955780029,1
+Non Accident/real_videos__V3oNEkBwP7M_00_f33.jpg,Kaza Yok,0.7370474338531494,1
+Non Accident/real_videos__YXj8m_rAyaE_00_f99.jpg,Kaza Yok,0.7446094751358032,1
+Non Accident/real_videos__V3oNEkBwP7M_00_f122.jpg,Kaza Yok,0.7473251223564148,1
+Non Accident/real_videos__mllfWsyVZ1s_00_f39.jpg,Kaza Yok,0.7482104897499084,1
+data/train/Non Accident/test_25.jpg,Kaza Yok,0.7510556578636169,1
+Non Accident/real_videos__YXj8m_rAyaE_00_f152.jpg,Kaza Yok,0.7571102976799011,1
+Non Accident/real_videos__tJlFR_bbD6s_00_f7.jpg,Kaza Yok,0.7588145732879639,1
+Non Accident/real_videos__cPyZuPSQrkI_00_f37.jpg,Kaza Yok,0.7683728933334351,1
+Non Accident/real_videos__gbM45Kpz814_00_f55.jpg,Kaza Yok,0.7703403830528259,1
+Non Accident/real_videos__6eUG-Pp36_s_00_f260.jpg,Kaza Yok,0.777134358882904,1
+Non Accident/real_videos__6oymx7wBmjw_04_f48.jpg,Kaza Yok,0.7819961309432983,1
+Non Accident/real_videos__HC89136mZXs_00_f21.jpg,Kaza Yok,0.7823829054832458,1
+Non Accident/real_videos__sckLwIfeCT4_00_f64.jpg,Kaza Yok,0.7896614074707031,1
+Non Accident/real_videos__y4Evv5By6sg_3_00_f5.jpg,Kaza Yok,0.7901384830474854,1
+Non Accident/real_videos__adNfN1i5mXs_00_f1.jpg,Kaza Yok,0.7933709621429443,1
+Non Accident/real_videos__X09_GoSwRR0_00_f299.jpg,Kaza Yok,0.7936846613883972,1
+Non Accident/real_videos__UcJKeuDYOzc_3_00_f46.jpg,Kaza Yok,0.8008044958114624,1
+Non Accident/real_videos__JZcTEwl1Od4_00_f122.jpg,Kaza Yok,0.8013766407966614,1
+Non Accident/real_videos__jNwobbqjKiE_00_f150.jpg,Kaza Yok,0.8036166429519653,1
+Non Accident/real_videos__jNwobbqjKiE_00_f108.jpg,Kaza Yok,0.8072221279144287,1
+Non Accident/real_videos__ig4k6LEEMy0_00_f50.jpg,Kaza Yok,0.8081513047218323,1
+Non Accident/real_videos__LklNl33KztU_00_f55.jpg,Kaza Yok,0.8133383989334106,1
+Non Accident/real_videos__gwHMR2FEVKA_00_f85.jpg,Kaza Yok,0.8178521990776062,1
+Non Accident/real_videos__rQy2l6gxB8c_0_00_f84.jpg,Kaza Yok,0.8185902237892151,1
+data/train/Non Accident/test_23.jpg,Kaza Yok,0.8191470503807068,1
+Non Accident/real_videos__adNfN1i5mXs_00_f25.jpg,Kaza Yok,0.8226571083068848,1
+Non Accident/real_videos__rQy2l6gxB8c_3_00_f12.jpg,Kaza Yok,0.8313488364219666,1
+Non Accident/real_videos__OjjbNRuOJhc_00_f28.jpg,Kaza Yok,0.832874596118927,1
+Non Accident/real_videos__w7lzIHFlSsE_00_f26.jpg,Kaza Yok,0.8359198570251465,1
+Non Accident/real_videos__m2uBNOFIvKk_00_f14.jpg,Kaza Yok,0.8409070372581482,1
+Non Accident/real_videos__6eUG-Pp36_s_00_f182.jpg,Kaza Yok,0.864261269569397,1
+Non Accident/real_videos__X09_GoSwRR0_00_f244.jpg,Kaza Yok,0.8673610091209412,1
+Non Accident/real_videos__0a405keDKpc_00_f92.jpg,Kaza Yok,0.8785410523414612,1
+Non Accident/real_videos__HMdWAx9g5eI_00_f23.jpg,Kaza Yok,0.893358051776886,1
+Non Accident/real_videos__mllfWsyVZ1s_00_f0.jpg,Kaza Yok,0.9015308022499084,1
+Non Accident/real_videos__0a405keDKpc_00_f182.jpg,Kaza Yok,0.9211753606796265,1
+Non Accident/real_videos__UcJKeuDYOzc_3_00_f121.jpg,Kaza Yok,0.9290297031402588,1
+Non Accident/real_videos__AuQz_-J2kzc_5_00_f12.jpg,Kaza Yok,0.9495488405227661,1
+Non Accident/real_videos__Ns30XeulhHo_04_f5.jpg,Kaza Yok,0.9725243449211121,1
+Non Accident/real_videos__TqwcLiIQq3A_3_00_f838.jpg,Kaza Yok,0.9725950360298157,1

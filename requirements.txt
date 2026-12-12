@@ -1,0 +1,18 @@
+# KazaRadar AI — Streamlit uygulaması ve yerel betikler için gereksinimler.
+# (Model eğitimi Google Colab'da yapılır; Colab'da bu paketler zaten kuruludur.)
+#
+# Kurulum (proje klasöründe, sanal ortam aktifken):
+#   pip install -r requirements.txt
+#
+# Not: Windows'ta "pip install torch" ekran kartsız (CPU) sürümü kurar; uygulama CPU'da rahat çalışır.
+
+streamlit==1.45.1
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26,<3
+pandas>=2.0,<3
+opencv-python>=4.9
+pillow>=10.0
+plotly>=5.20
+matplotlib>=3.8
+scikit-learn>=1.4

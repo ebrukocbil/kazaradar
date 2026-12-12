@@ -1,0 +1,90 @@
+{
+  "project": "KazaRadar AI",
+  "created_at": "2026-12-12T16:33:53.272638+00:00",
+  "device": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "best_model": "resnet50",
+  "best_model_display": "ResNet-50 (transfer learning)",
+  "selection_rule": "Doğrulama seti F1 skoru (test seti seçimde kullanılmadı)",
+  "hparam_best": {
+    "lr": 0.0003,
+    "dropout": 0.2
+  },
+  "dataset": {
+    "n_images_final": 4679,
+    "class_counts": {
+      "Kaza Var": 2827,
+      "Kaza Yok": 1852
+    },
+    "split_counts": {
+      "test": {
+        "Kaza Var": 383,
+        "Kaza Yok": 266
+      },
+      "train": {
+        "Kaza Var": 2060,
+        "Kaza Yok": 1347
+      },
+      "val": {
+        "Kaza Var": 384,
+        "Kaza Yok": 239
+      }
+    }
+  },
+  "models": {
+    "simple_cnn": {
+      "model": "Basit CNN (sıfırdan)",
+      "threshold": 0.51,
+      "val_f1": 0.5915492957746479,
+      "val_bacc": 0.5307596757322175,
+      "val_roc_auc": 0.5215361314504882,
+      "test_accuracy": 0.5546995377503852,
+      "test_balanced_accuracy": 0.5601258367851745,
+      "test_precision": 0.6506410256410257,
+      "test_recall": 0.5300261096605744,
+      "test_f1": 0.5841726618705037,
+      "test_roc_auc": 0.5754039144859538,
+      "params_m": 1.20637,
+      "latency_ms_cpu": 106.2,
+      "train_seconds": 404.3,
+      "test_f1_accident": 0.594855305466238,
+      "test_f1_kaggle": 0.4931506849315068
+    },
+    "resnet50": {
+      "model": "ResNet-50 (transfer learning)",
+      "threshold": 0.62,
+      "val_f1": 0.6588579795021962,
+      "val_bacc": 0.6381570345188284,
+      "val_roc_auc": 0.6848032165271967,
+      "test_accuracy": 0.600924499229584,
+      "test_balanced_accuracy": 0.6079035709377882,
+      "test_precision": 0.6987179487179487,
+      "test_recall": 0.5691906005221932,
+      "test_f1": 0.6273381294964029,
+      "test_roc_auc": 0.6904042089558099,
+      "params_m": 23.51213,
+      "latency_ms_cpu": 160.3,
+      "train_seconds": 555.1,
+      "test_f1_accident": 0.6304,
+      "test_f1_kaggle": 0.6
+    },
+    "efficientnet_b0": {
+      "model": "EfficientNet-B0 (transfer learning)",
+      "threshold": 0.52,
+      "val_f1": 0.6012658227848101,
+      "val_bacc": 0.6260569211994421,
+      "val_roc_auc": 0.6677944124825663,
+      "test_accuracy": 0.5808936825885979,
+      "test_balanced_accuracy": 0.6139009403404071,
+      "test_precision": 0.7534246575342466,
+      "test_recall": 0.4308093994778068,
+      "test_f1": 0.5481727574750831,
+      "test_roc_auc": 0.7110956241779384,
+      "params_m": 4.01011,
+      "latency_ms_cpu": 76.2,
+      "train_seconds": 454.8,
+      "test_f1_accident": 0.5300751879699248,
+      "test_f1_kaggle": 0.6857142857142857
+    }
+  }
+}

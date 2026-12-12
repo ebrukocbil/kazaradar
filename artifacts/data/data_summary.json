@@ -1,0 +1,167 @@
+{
+  "source": "Kaggle — Accident Detection From CCTV Footage + ACCIDENT (çıkarılmış kareler)",
+  "source_counts": {
+    "accident": {
+      "Kaza Var": 2365,
+      "Kaza Yok": 1325
+    },
+    "kaggle": {
+      "Kaza Yok": 527,
+      "Kaza Var": 462
+    }
+  },
+  "n_groups_total": 1355,
+  "kaggle_slug": "ckay16/accident-detection-from-cctv-footage",
+  "n_images_raw": 4679,
+  "n_unreadable": 0,
+  "n_conflict_removed": 0,
+  "n_images_final": 4679,
+  "class_counts": {
+    "Kaza Var": 2827,
+    "Kaza Yok": 1852
+  },
+  "imbalance_ratio": 1.526,
+  "orig_split_counts": {
+    "test": {
+      "Kaza Var": 47,
+      "Kaza Yok": 53
+    },
+    "train": {
+      "Kaza Var": 369,
+      "Kaza Yok": 422
+    },
+    "unknown": {
+      "Kaza Var": 2365,
+      "Kaza Yok": 1325
+    },
+    "val": {
+      "Kaza Var": 46,
+      "Kaza Yok": 52
+    }
+  },
+  "split_counts": {
+    "test": {
+      "Kaza Var": 383,
+      "Kaza Yok": 266
+    },
+    "train": {
+      "Kaza Var": 2060,
+      "Kaza Yok": 1347
+    },
+    "val": {
+      "Kaza Var": 384,
+      "Kaza Yok": 239
+    }
+  },
+  "duplicates": {
+    "images": 989,
+    "groups": 182,
+    "groups_with_duplicates": 74,
+    "images_in_duplicate_groups": 881,
+    "largest_group": 56,
+    "groups_with_conflicting_labels": 29
+  },
+  "leakage_original_split": {
+    "split_column": "orig_split",
+    "val": {
+      "images": 98,
+      "leaked_images": 90,
+      "leaked_ratio": 0.9184
+    },
+    "test": {
+      "images": 100,
+      "leaked_images": 83,
+      "leaked_ratio": 0.83
+    }
+  },
+  "hash_threshold": 6,
+  "image_size": {
+    "median_width": 480.0,
+    "median_height": 320.0,
+    "min_width": 314,
+    "max_width": 1280
+  },
+  "model_input_size": 224,
+  "samples": [
+    {
+      "file": "kaza_yok_00.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_01.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_02.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_03.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_04.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_05.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_06.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_yok_07.jpg",
+      "label": 0,
+      "class_name": "Kaza Yok"
+    },
+    {
+      "file": "kaza_var_00.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_01.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_02.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_03.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_04.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_05.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_06.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    },
+    {
+      "file": "kaza_var_07.jpg",
+      "label": 1,
+      "class_name": "Kaza Var"
+    }
+  ]
+}

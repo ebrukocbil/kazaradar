@@ -1,0 +1,38 @@
+{
+  "description": "Deney 1: yalnızca Kaggle verisiyle eğitim (test: Kaggle, 92 görüntü / 18 sahne). Deney 2: Kaggle + ACCIDENT kareleriyle eğitim (test: 649 görüntü / 199 sahne).",
+  "models": {
+    "simple_cnn": {
+      "exp1_test_roc_auc": 0.4673076923076923,
+      "exp1_test_n": 92,
+      "exp2_kaggle_roc_auc": 0.6556847545219638,
+      "exp2_kaggle_bacc": 0.625968992248062,
+      "exp2_kaggle_n": 115,
+      "exp2_accident_roc_auc": 0.5356579745300182,
+      "exp2_accident_bacc": 0.5220588235294117,
+      "exp2_accident_n": 534,
+      "exp2_all_roc_auc": 0.5754039144859538
+    },
+    "resnet50": {
+      "exp1_test_roc_auc": 0.5629807692307692,
+      "exp1_test_n": 92,
+      "exp2_kaggle_roc_auc": 0.8136304909560723,
+      "exp2_kaggle_bacc": 0.7025193798449612,
+      "exp2_kaggle_n": 115,
+      "exp2_accident_roc_auc": 0.6207701637355973,
+      "exp2_accident_bacc": 0.562901758641601,
+      "exp2_accident_n": 534,
+      "exp2_all_roc_auc": 0.6904042089558099
+    },
+    "efficientnet_b0": {
+      "exp1_test_roc_auc": 0.6490384615384615,
+      "exp1_test_n": 92,
+      "exp2_kaggle_roc_auc": 0.9276485788113695,
+      "exp2_kaggle_bacc": 0.7582364341085271,
+      "exp2_kaggle_n": 115,
+      "exp2_accident_roc_auc": 0.6195421467556095,
+      "exp2_accident_bacc": 0.5759096422073985,
+      "exp2_accident_n": 534,
+      "exp2_all_roc_auc": 0.7110956241779384
+    }
+  }
+}
