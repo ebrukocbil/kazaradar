@@ -74,11 +74,23 @@ h1, h2, h3 {letter-spacing: -0.01em;}
 .kr-empty {border: 2px dashed #CBD5E1; border-radius: 14px; padding: 26px; text-align: center; color: #475569; background: #fff;}
 .kr-empty b {color: #0F172A;}
 
-section[data-testid="stSidebar"] {background: #0F172A;}
-section[data-testid="stSidebar"] * {color: #E2E8F0;}
-section[data-testid="stSidebar"] .kr-brand {padding: 4px 4px 14px 4px; border-bottom: 1px solid rgba(255,255,255,.12); margin-bottom: 8px;}
-section[data-testid="stSidebar"] .kr-brand b {font-size: 1.15rem; color: #fff;}
-section[data-testid="stSidebar"] .kr-brand span {display: block; font-size: .8rem; color: #94A3B8;}
+.kr-news {display: flex; gap: 16px; background: #fff; border: 1px solid #E5E9F2; border-radius: 14px;
+  padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(15,23,42,.04); align-items: flex-start;}
+.kr-news .photo {width: 130px; height: 130px; border-radius: 10px; flex-shrink: 0; background: #E2E8F0;
+  overflow: hidden;}
+.kr-news .photo img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.kr-news .body {flex: 1; min-width: 0;}
+.kr-news h4 {margin: 0 0 2px 0; font-size: 1rem; color: #0F172A;}
+.kr-news .meta {color: #64748B; font-size: .78rem; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .03em;}
+.kr-news p {margin: 0 0 8px 0; color: #475569; font-size: .92rem; line-height: 1.5;}
+.kr-news a {color: #2563EB; font-weight: 700; font-size: .82rem; text-decoration: none;}
+.kr-news a:hover {text-decoration: underline;}
+
+section[data-testid="stSidebar"] {background: #E5E7EB;}
+section[data-testid="stSidebar"] * {color: #0F172A;}
+section[data-testid="stSidebar"] .kr-brand {padding: 4px 4px 14px 4px; border-bottom: 1px solid rgba(15,23,42,.12); margin-bottom: 8px;}
+section[data-testid="stSidebar"] .kr-brand b {font-size: 1.15rem; color: #0F172A;}
+section[data-testid="stSidebar"] .kr-brand span {display: block; font-size: .8rem; color: #334155;}
 section[data-testid="stSidebar"] [data-baseweb="select"] * {color: #0F172A;}
 div[data-testid="stExpander"] {background: #fff; border-radius: 12px;}
 </style>
@@ -124,6 +136,22 @@ def pipeline(steps: list[tuple[str, str]]) -> None:
     items = "".join(f'<div class="kr-step"><div class="n">{i}</div><b>{html.escape(t)}</b><span>{d}</span></div>'
                     for i, (t, d) in enumerate(steps, 1))
     st.markdown(f'<div class="kr-pipeline">{items}</div>', unsafe_allow_html=True)
+
+
+def news_card(name: str, meta: str, text: str, source_name: str, source_url: str, photo_url: str) -> None:
+    """Gerçek bir haber olayını kaynağı ve fotoğrafıyla gösteren kart (Motivasyon bölümü için)."""
+    st.markdown(f"""<div class="kr-news">
+    <div class="photo"><img src="{html.escape(photo_url)}" alt="{html.escape(name)}"
+        onerror="this.closest('.photo').style.display='flex';this.style.display='none';
+                 this.closest('.photo').innerHTML='📷';this.closest('.photo').style.alignItems='center';
+                 this.closest('.photo').style.justifyContent='center';this.closest('.photo').style.fontSize='2rem';"></div>
+    <div class="body">
+        <h4>{html.escape(name)}</h4>
+        <div class="meta">{html.escape(meta)}</div>
+        <p>{text}</p>
+        <a href="{html.escape(source_url)}" target="_blank" rel="noopener noreferrer">Kaynak: {html.escape(source_name)} ↗</a>
+    </div>
+    </div>""", unsafe_allow_html=True)
 
 
 def empty_state(what: str, how: str = "Colab eğitim notebook'unu çalıştırıp <code>artifacts</code> klasörünü projeye kopyalayın.") -> None:

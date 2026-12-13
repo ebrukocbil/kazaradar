@@ -38,6 +38,44 @@ with c3:
     ui.card("Kameralar var, izleyen yok", "Şehirlerde binlerce trafik kamerası bulunur; hepsini aynı anda "
             "insanların izlemesi mümkün değildir. Yapay zekâ bu yükü üstlenebilir.", "📹")
 
+ui.callout(
+    "Bu bir istatistik değil. Türkiye'de, kazası <b>saatlerce kimse tarafından fark edilmediği</b> için "
+    "hayatını kaybeden gerçek insanlar var. Aşağıdaki üç olay, haber kaynaklarıyla birlikte belgelenmiştir.",
+    "danger",
+)
+
+ui.news_card(
+    name="Ömer Kocausta (33) — Denizli, Bekilli",
+    meta="13 Ekim 2026 · berber",
+    text="Bir eğlence mekânından ayrıldıktan sonra kontrolden çıkan aracı dereye uçtu. Kaza, aramadan "
+         "bağımsız olarak yaklaşık <b>3 saat sonra</b> yoldan geçen bir vatandaş tarafından tesadüfen fark edildi. "
+         "Sağlık ekipleri ulaştığında kan kaybından hayatını kaybetmişti.",
+    source_name="Aydın Denge Haber",
+    source_url="https://www.aydindenge.com.tr/denizli/13/10/2026/kazadan-saatler-sonra-bulundu-kurtarilamadi",
+    photo_url="https://www.aydindenge.com.tr/media/denge/YTZjVgIrnBbMYGZoWjQxoKSPKOgSVMxBEeHqGlcLAngCLImMyjgEfoYJoLQfbWIY.jpg",
+)
+ui.news_card(
+    name="Hüseyin Cahit Soytaş (78) — Adana, Kozan",
+    meta="15 Ekim 2022",
+    text="Keskin bir virajı alamayan sürücünün aracı şarampole yuvarlanıp dere yatağında gözden kayboldu. "
+         "Ailesi kendisinden haber alamayınca jandarmaya başvurdu; güzergâhı ancak kamera kayıtları incelenerek "
+         "belirlenebildi. Araç ve sürücü <b>yaklaşık 9 saat sonra</b> bulunabildi.",
+    source_name="Mynet",
+    source_url="https://www.mynet.com/trafik-kazasi-gecirdi-cesedi-saatler-sonra-bulundu-110107011325",
+    photo_url="https://imgrosetta.mynet.com.tr/file/15661404/15661404-860x480.jpg",
+)
+ui.news_card(
+    name="Erencan Fiş (19) — Bolu",
+    meta="26 Ocak 2026",
+    text="Gece motosikletiyle kontrolünü kaybedip yol kenarındaki refüje savrulan genç sürücü, kimse tarafından "
+         "fark edilmeden <b>sabaha kadar</b> olay yerinde kaldı. Kendisine ancak ailesinin telefon konum "
+         "uygulamasıyla yaptığı takip sayesinde ulaşılabildi.",
+    source_name="Bolu'nun Sesi",
+    source_url="https://www.bolununsesi.com/haber/172118/gece-fark-edilmeyen-motosiklet-kazasi-19-yasindaki-genc-olu-bulundu",
+    photo_url="https://www.bolununsesi.com/fotolar/2026/gece-fark-edilmeyen-motosiklet-kazasi-19-yasindaki-genc-olu-bulundu-1769415524.jpg",
+)
+st.caption("Fotoğraflar ilgili haber kaynaklarından alınmıştır; telif hakları kaynak kuruluşlara aittir.")
+
 ui.section("Projenin amacı", kicker="Hedef")
 st.markdown("""
 Bu projede bir trafik kamerası görüntüsünde **kaza olup olmadığını** sınıflandıran bir derin öğrenme modeli
